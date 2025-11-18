@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e6e6e6;
+    padding: 40px 0;
+}
+
+.resume-wrapper {
+    background: #fff;
+    width: 600px;
+    margin: auto;
+    padding: 40px 50px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.top-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.top-section h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.contact {
+    font-size: 14px;
+    color: #777;
+}
+
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+section h2 {
+    font-size: 20px;
+    color: #444;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.profile p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.skills ul {
+    list-style-type: square;
+    margin-left: 20px;
+    color: #555;
+}
+
+.skills li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.exp-item {
+    margin-bottom: 15px;
+}
+
+.exp-item h3 {
+    font-size: 16px;
+    color: #333;
+}
+
+.exp-item .date {
+    font-size: 13px;
+    color: #777;
+}
+
+.exp-item p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+}
